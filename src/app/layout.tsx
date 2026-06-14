@@ -5,11 +5,10 @@ import "./globals.css";
 const inter = Inter({ subsets: ["latin"] });
 
 export const metadata: Metadata = {
-  title: "CI/CD 체험하기",
-  description: "Dashboard for blue-green deployment",
+  title: "아르고 롤아웃 체험하기",
+  description: "Dashboard for canary deployment",
   icons: {
-      // icon: "/gear.svg"
-      icon: "jenkins.webp"
+      icon: "argo.webp"
     },
 };
 
